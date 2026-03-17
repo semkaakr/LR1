@@ -46,11 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="ActivityForm .cs">
+    <Compile Include="ActivityForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ActivityForm .Designer.cs">
-      <DependentUpon>ActivityForm .cs</DependentUpon>
+    <Compile Include="ActivityForm.Designer.cs">
+      <DependentUpon>ActivityForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>

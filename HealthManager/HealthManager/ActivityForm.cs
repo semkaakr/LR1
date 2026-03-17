@@ -85,6 +85,5 @@ namespace HealthManager
             this.Controls.Add(okButton);
             this.Controls.Add(cancelButton);
         }
-
     }
 }
